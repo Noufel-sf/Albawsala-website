@@ -1,5 +1,7 @@
 "use client";
 
+import Reveal from "./ui/Reveal";
+
 const objectives = [
   " تعزيز وعي الشباب بأهمية المشاركة في الحياة العامة ودورهم في المساهمة في تنمية المجتمع وخدمة الصالح العام...",
   " توفير تكوين منهجي لـ 50 إلى 100 شاب(ة)  في مجالات العمل السياسي ,المدني و المهارات القيادية و التواصلية.",
@@ -47,7 +49,7 @@ export default function ProblemAndObjectives() {
     >
       <div className="mx-auto w-full max-w-6xl space-y-14">
         {/* ── Header ─────────────────────────────────────────── */}
-        <div className="pr-6">
+        <Reveal className="pr-6">
           <span className="inline-block text-xs font-bold uppercase tracking-widest text-primary mb-3">
             برنامج البوصلة
           </span>
@@ -79,46 +81,50 @@ export default function ProblemAndObjectives() {
             المدني والسياسي، ويهدف إلى تنمية الوعي والمعرفة والمهارات اللازمة
             للإسهام الإيجابي في المجتمع والشأن العام.
           </p>
-        </div>
+        </Reveal>
 
         {/* ── Problem + Goal ─────────────────────────────────── */}
         <div className="grid gap-5 lg:grid-cols-2">
           {/* Problem */}
-          <div className="group relative overflow-hidden rounded-3xl bg-rose-50 p-8 border border-rose-100">
-            <p className="heading text-xs font-bold uppercase tracking-widest text-rose-500 mb-4">
-              الإشكالية
-            </p>
+          <Reveal>
+            <div className="group relative h-full overflow-hidden rounded-3xl bg-rose-50 p-8 border border-rose-100">
+              <p className="heading text-xs font-bold uppercase tracking-widest text-rose-500 mb-4">
+                الإشكالية
+              </p>
 
-            <p className="mt-4 text-base leading-8 text-rose-800/80">
-              عزوف متزايد لدى الشباب عن الانخراط والمشاركة المجتمع مقابل غياب
-              التوعية و التكوين الجاد.
-            </p>
-            {/* decorative number */}
-            <span className="absolute -left-3 -bottom-6 text-[7rem] font-black text-rose-200/60 select-none leading-none pointer-events-none">
-              ؟
-            </span>
-          </div>
+              <p className="mt-4 text-base leading-8 text-rose-800/80">
+                عزوف متزايد لدى الشباب عن الانخراط والمشاركة المجتمع مقابل غياب
+                التوعية و التكوين الجاد.
+              </p>
+              {/* decorative number */}
+              <span className="absolute -left-3 -bottom-6 text-[7rem] font-black text-rose-200/60 select-none leading-none pointer-events-none">
+                ؟
+              </span>
+            </div>
+          </Reveal>
 
           {/* Goal */}
-          <div className="group relative overflow-hidden rounded-3xl bg-emerald-50 p-8 ">
-            <p className="heading text-xs font-bold uppercase tracking-widest text-emerald-600 mb-4">
-              الهدف العام
-            </p>
-            <h3 className="heading text-2xl font-extrabold text-emerald-900 sm:text-3xl leading-snug">
-              تأهيل 50–100 شاب لصناعة القرار
-            </h3>
-            <p className="mt-4 text-base leading-8 text-emerald-900/80">
-              تأهيل ما بين 50 و100 شاب في مجالات السياسة وصناعة القرار، عبر
-              برنامج يجمع بين المعرفة النظرية والتطبيق العملي.
-            </p>
-            <span className="absolute -left-3 -bottom-6 text-[7rem] font-black text-emerald-200/60 select-none leading-none pointer-events-none">
-              ✓
-            </span>
-          </div>
+          <Reveal delay={100}>
+            <div className="group relative h-full overflow-hidden rounded-3xl bg-emerald-50 p-8 ">
+              <p className="heading text-xs font-bold uppercase tracking-widest text-emerald-600 mb-4">
+                الهدف العام
+              </p>
+              <h3 className="heading text-2xl font-extrabold text-emerald-900 sm:text-3xl leading-snug">
+                تأهيل 50–100 شاب لصناعة القرار
+              </h3>
+              <p className="mt-4 text-base leading-8 text-emerald-900/80">
+                تأهيل ما بين 50 و100 شاب في مجالات السياسة وصناعة القرار، عبر
+                برنامج يجمع بين المعرفة النظرية والتطبيق العملي.
+              </p>
+              <span className="absolute -left-3 -bottom-6 text-[7rem] font-black text-emerald-200/60 select-none leading-none pointer-events-none">
+                ✓
+              </span>
+            </div>
+          </Reveal>
         </div>
 
         {/* ── Target Audience ────────────────────────────────── */}
-        <div className="rounded-3xl  bg-white p-8 sm:p-10">
+        <Reveal className="rounded-3xl  bg-white p-8 sm:p-10">
           <div className="flex items-start gap-5">
             <div className="shrink-0 w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center">
               <svg
@@ -151,12 +157,13 @@ export default function ProblemAndObjectives() {
               </p>
             </div>
           </div>
-        </div>
+        </Reveal>
 
         {/* ── Objectives + Results ───────────────────────────── */}
         <div className="grid gap-6 lg:grid-cols-2">
           {/* Objectives */}
-          <div className="rounded-3xl  bg-white p-6 sm:p-8">
+          <Reveal>
+            <div className="h-full rounded-3xl  bg-white p-6 sm:p-8">
             <div className="flex items-center gap-3 mb-6">
               <span className="w-8 h-8 rounded-xl bg-primary/10 flex items-center justify-center">
                 <svg
@@ -192,10 +199,12 @@ export default function ProblemAndObjectives() {
                 </li>
               ))}
             </ul>
-          </div>
+            </div>
+          </Reveal>
 
           {/* Results */}
-          <div className="rounded-3xl  bg-white p-6 sm:p-8">
+          <Reveal delay={100}>
+            <div className="h-full rounded-3xl  bg-white p-6 sm:p-8">
             <div className="flex items-center gap-3 mb-6">
               <span className="w-8 h-8 rounded-xl bg-emerald-100 flex items-center justify-center">
                 <svg
@@ -242,7 +251,8 @@ export default function ProblemAndObjectives() {
                 </li>
               ))}
             </ul>
-          </div>
+            </div>
+          </Reveal>
         </div>
 
         {/* ── Solutions ──────────────────────────────────────── */}
@@ -259,19 +269,20 @@ export default function ProblemAndObjectives() {
           </div>
 
           <div className="grid gap-5 sm:grid-cols-3">
-            {solutions.map((item) => (
-              <div
-                key={item.title}
-                className="group cursor-pointer rounded-2xl border border-primary/15 bg-white p-6 hover:border-primary/40 hover:-translate-y-1 transition-all duration-200"
-              >
-                <span className="block font-black text-3xl text-primary/20 mb-4 leading-none">
-                  {item.icon}
-                </span>
-                <h4 className="heading text-lg font-extrabold text-slate-900 mb-2">
-                  {item.title}
-                </h4>
-                <p className="text-sm leading-7 text-slate-500">{item.body}</p>
-              </div>
+            {solutions.map((item, idx) => (
+              <Reveal key={item.title} delay={idx * 90}>
+                <div
+                  className="group h-full cursor-pointer rounded-2xl border border-primary/15 bg-white p-6 hover:border-primary/40 hover:-translate-y-1 transition-all duration-200"
+                >
+                  <span className="block font-black text-3xl text-primary/20 mb-4 leading-none">
+                    {item.icon}
+                  </span>
+                  <h4 className="heading text-lg font-extrabold text-slate-900 mb-2">
+                    {item.title}
+                  </h4>
+                  <p className="text-sm leading-7 text-slate-500">{item.body}</p>
+                </div>
+              </Reveal>
             ))}
           </div>
         </div>

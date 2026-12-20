@@ -13,7 +13,7 @@ export default function Page() {
       <HeroSection />
       <OurVision />
       <ProblemAndObjectives />
-      <OurGoal />
+      {/* <OurGoal /> */}
       <OurValues />
       <Plan />
       {/* <OurValues2 /> */}

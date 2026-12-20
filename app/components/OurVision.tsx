@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Reveal from "./ui/Reveal";
 
 export default function OurVision() {
   return (
@@ -26,7 +27,7 @@ export default function OurVision() {
 
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-12 lg:flex-row lg:items-stretch lg:gap-16">
         {/* ── Text column ─────────────────────────────────── */}
-        <div className="flex flex-1 flex-col justify-center text-right">
+        <Reveal className="flex flex-1 flex-col justify-center text-right">
           {/* badge */}
           <span className="inline-flex w-fit items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary">
             <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
@@ -64,17 +65,20 @@ export default function OurVision() {
               </p>
             </article>
           </div>
-        </div>
+        </Reveal>
 
         {/* ── Image column ─────────────────────────────────── */}
-        <div className="relative w-full max-w-sm shrink-0 sm:max-w-md lg:max-w-[26rem]">
+        <Reveal
+          delay={120}
+          className="relative w-full max-w-sm shrink-0 sm:max-w-md lg:max-w-[26rem]"
+        >
           {/* decorative frame behind image */}
           <div className="absolute -bottom-4 -left-4 h-full w-full rounded-3xl border-2 border-primary/15" />
 
           {/* image container */}
           <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/60">
             <Image
-              src="/why.png"
+              src="/why2.png"
               alt="لماذا هذا البرنامج مهم"
               fill
               className="object-cover"
@@ -92,7 +96,7 @@ export default function OurVision() {
               color: "var(--color-primary, #2563eb)",
             }}
           />
-        </div>
+        </Reveal>
       </div>
     </section>
   );

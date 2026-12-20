@@ -1,4 +1,5 @@
 import React from "react";
+import Reveal from "./ui/Reveal";
 
 const values = [
   {
@@ -34,7 +35,7 @@ export default function OurValues() {
       <div className="absolute inset-0 -z-10 bg-primary/50 opacity-70" />
 
       <div className="mx-auto grid w-full max-w-7xl items-start gap-8 lg:grid-cols-2 lg:gap-12">
-        <div className="">
+        <Reveal>
           <h2 className="heading text-right text-5xl font-bold leading-tight text-white sm:text-6xl lg:text-7xl">
             قيمٌ منها ننطلق
           </h2>
@@ -43,27 +44,28 @@ export default function OurValues() {
             بإمكانية استثنائية نبني أثرًا سياسيًا واعيًا ومستدامًا يُحدث
             التغيير.
           </p>
-        </div>
+        </Reveal>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5">
-            {values.map((value) => (
-              <article
-                key={value.title}
-                className="rounded-2xl border border-white/25 bg-white/95 shadow-[0_14px_30px_rgba(0,0,0,0.18)] backdrop-blur"
-              >
-                <div className="min-h-28 px-6 py-5 sm:min-h-32">
-                  <h3 className="heading text-right text-3xl font-bold text-slate-900">
-                    {value.title}
-                  </h3>
-                </div>
+            {values.map((value, idx) => (
+              <Reveal key={value.title} delay={idx * 80}>
+                <article
+                  className="h-full rounded-2xl border border-white/25 bg-white/95 shadow-[0_14px_30px_rgba(0,0,0,0.18)] backdrop-blur"
+                >
+                  <div className="min-h-28 px-6 py-5 sm:min-h-32">
+                    <h3 className="heading text-right text-3xl font-bold text-slate-900">
+                      {value.title}
+                    </h3>
+                  </div>
 
-                <div className="h-px w-full bg-slate-200" />
+                  <div className="h-px w-full bg-slate-200" />
 
-                <div className="min-h-28 px-6 py-5 sm:min-h-32">
-                  <p className="text-right text-lg leading-8 text-slate-700">
-                    {value.description}
-                  </p>
-                </div>
-              </article>
+                  <div className="min-h-28 px-6 py-5 sm:min-h-32">
+                    <p className="text-right text-lg leading-8 text-slate-700">
+                      {value.description}
+                    </p>
+                  </div>
+                </article>
+              </Reveal>
             ))}
         </div>
 

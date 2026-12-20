@@ -1,4 +1,5 @@
 import AccordionItem, { type FAQItem } from "./AcordionItem";
+import Reveal from "./ui/Reveal";
 
 const faqs: FAQItem[] = [
   {
@@ -44,7 +45,7 @@ export default function FaqSection() {
       <div className="mx-auto max-w-4xl  p-6 sm:p-10">
 
         {/* Header */}
-        <div className="mb-12 flex flex-col items-center gap-4 text-center">
+        <Reveal className="mb-12 flex flex-col items-center gap-4 text-center">
           <p className="rounded-full  heading px-4 py-2 text-sm font-semibold bg-secondary/10 text-primary">
             الأسئلة الشائعة
           </p>
@@ -57,14 +58,14 @@ export default function FaqSection() {
             التكوينات السياسية والقيادية.
           </p>
           <div className="mt-1 h-px w-14 bg-primary" />
-        </div>
+        </Reveal>
 
         {/* Accordion list */}
-        <div className="overflow-hidden rounded-2xl border border-primary/15 bg-white/70">
+        <Reveal delay={100} className="overflow-hidden rounded-2xl border border-primary/15 bg-white/70">
           {faqs.map((faq) => (
             <AccordionItem key={faq.id} item={faq} />
           ))}
-        </div>
+        </Reveal>
 
         {/* Footer note */}
         <p className="mt-8 text-center text-sm leading-relaxed text-slate-500">

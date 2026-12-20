@@ -1,3 +1,5 @@
+import Reveal from "./ui/Reveal";
+
 export default function OurGoal() {
   return (
     <section
@@ -6,7 +8,7 @@ export default function OurGoal() {
       className="relative overflow-hidden px-4 py-20 sm:px-8 lg:px-12"
     >
       <div className="mx-auto max-w-5xl">
-        <div className="p-6 sm:p-10 lg:p-12">
+        <Reveal className="p-6 sm:p-10 lg:p-12">
           <div className="flex flex-col gap-5">
             <span className="inline-flex w-fit items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-bold tracking-widest text-primary">
               <span className="h-1.5 w-1.5 rounded-full marker-underline bg-primary animate-pulse" />
@@ -44,7 +46,7 @@ export default function OurGoal() {
               </div>
             </div>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

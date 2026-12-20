@@ -1,10 +1,11 @@
 import React from "react";
 import { ArrowLeft } from "lucide-react";
+import Reveal from "./ui/Reveal";
 
 function CtaSection() {
   return (
     <section className="px-4 py-20 sm:px-8 lg:px-12">
-      <div className="mx-auto max-w-4xl rounded-3xl bg-linear-to-r from-primary to-third px-8 py-16 text-center shadow-xl sm:px-12">
+      <Reveal className="mx-auto max-w-4xl rounded-3xl bg-linear-to-r from-primary to-third px-8 py-16 text-center shadow-xl sm:px-12">
         <h2 className="heading mb-4 text-3xl font-bold text-white sm:text-4xl">
           هل تريد أن تكون جزءًا من فريقنا؟
         </h2>
@@ -19,7 +20,7 @@ function CtaSection() {
           سجل الآن
           <ArrowLeft className="h-5 w-5 transition-transform group-hover:-translate-x-1" />
         </a>
-      </div>
+      </Reveal>
     </section>
   );
 }
